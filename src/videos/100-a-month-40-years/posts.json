@@ -32543,7 +32543,8 @@
         "2026-12-28T03:36:10.315Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Am3-DufJEzGaIyw2ha4seaY\"}}",
         "2026-12-28T03:37:02.194Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A7L9XDPeT4T5J7GkhnvmZBl\"}}",
         "2026-12-28T03:37:55.483Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AAwlkUtr7E2ilgyXvP9ArTD\"}}",
-        "2026-12-28T03:38:47.762Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1g7aeqEDQZLpsgA-FJDsw2\"}}"
+        "2026-12-28T03:38:47.762Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1g7aeqEDQZLpsgA-FJDsw2\"}}",
+        "2026-12-28T03:39:41.155Z failed: GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A9OrF6jH_-W5p1ztdVNgaX_\"}}"
       ],
       "approvedHash": "38ade6582dea8b2e",
       "approvedAt": "2026-10-13T21:27:28.422Z",
@@ -32551,7 +32552,7 @@
         "id": "955391844306221",
         "url": "https://www.facebook.com/reel/955391844306221"
       },
-      "error": "GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1g7aeqEDQZLpsgA-FJDsw2\"}}"
+      "error": "GET https://graph.facebook.com/v25.0/955391844306221 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A9OrF6jH_-W5p1ztdVNgaX_\"}}"
     },
     {
       "id": "yt-short-02",
@@ -64538,7 +64539,8 @@
         "2026-12-28T03:36:11.356Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AEf6pG-qBhLx3WGe_ep3aOD\"}}",
         "2026-12-28T03:37:03.230Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A01dQiiL8JExfXx2hKf1SOw\"}}",
         "2026-12-28T03:37:56.541Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ArfLBoTveUnSjRy03ElvfL2\"}}",
-        "2026-12-28T03:38:48.816Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A4uQ1Jn6i1ZrA3NuCo8IjP9\"}}"
+        "2026-12-28T03:38:48.816Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A4uQ1Jn6i1ZrA3NuCo8IjP9\"}}",
+        "2026-12-28T03:39:42.223Z failed: GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A5Ot0Wuk61UvO9Z1mNPayTT\"}}"
       ],
       "approvedHash": "738c6043b89a90b8",
       "approvedAt": "2026-10-13T21:27:29.498Z",
@@ -64546,7 +64548,7 @@
         "id": "27835812789425852",
         "url": "https://www.facebook.com/reel/27835812789425852"
       },
-      "error": "GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A4uQ1Jn6i1ZrA3NuCo8IjP9\"}}"
+      "error": "GET https://graph.facebook.com/v25.0/27835812789425852 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A5Ot0Wuk61UvO9Z1mNPayTT\"}}"
     },
     {
       "id": "yt-short-03",
@@ -95995,7 +95997,8 @@
         "2026-12-28T03:36:12.386Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AVZxzgGbk1fnR7yr_v1bSkQ\"}}",
         "2026-12-28T03:37:04.246Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Azs9yZQZm1Puk_wpyw3MR64\"}}",
         "2026-12-28T03:37:57.594Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"APbW8IrURrY7EgqGR276RCr\"}}",
-        "2026-12-28T03:38:49.837Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC5febuqCUNTfORoFPWnx0c\"}}"
+        "2026-12-28T03:38:49.837Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC5febuqCUNTfORoFPWnx0c\"}}",
+        "2026-12-28T03:39:43.276Z failed: GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Aw5mzUcik9cnHzxGezF6sKb\"}}"
       ],
       "approvedHash": "837be7dc23d7e85c",
       "approvedAt": "2026-10-13T21:27:30.461Z",
@@ -96003,7 +96006,7 @@
         "id": "1797568371558591",
         "url": "https://www.facebook.com/reel/1797568371558591"
       },
-      "error": "GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC5febuqCUNTfORoFPWnx0c\"}}"
+      "error": "GET https://graph.facebook.com/v25.0/1797568371558591 -> 400: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"Aw5mzUcik9cnHzxGezF6sKb\"}}"
     }
   ]
 }
